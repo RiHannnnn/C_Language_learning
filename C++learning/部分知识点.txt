@@ -1,0 +1,7 @@
+    cout<<sqrt(100)/*输出平方根*/<<pow(2,3);//2的三次幂
+	cout<<exp(1)/*e的n次幂*/ <<abs(-1); //整数绝对值
+
+	cout<<setw(12)<<setfill(*)<<left//设置12字符长，用*补充
+	cout<<fixed<<setprecison(2)//输出精准小数点后2位的浮点数
+
+	/*strcat(,)//字符串链接函数strcpy(,)字符串比较函数strlen()字符串长度*/

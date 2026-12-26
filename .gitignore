@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Visual Studio local state
+.vs/
+*.vcxproj.user
+*.suo
+
+# Build output
+[Dd]ebug/
+[Rr]elease/
+*.obj
+*.pdb
+*.ipch
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
+*.exe

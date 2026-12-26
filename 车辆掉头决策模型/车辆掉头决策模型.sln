@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "车辆掉头决策模型", "车辆掉头决策模型.vcxproj", "{A20A54A4-9487-43D7-9A42-8B36D8D09A72}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A20A54A4-9487-43D7-9A42-8B36D8D09A72}.Debug|x64.ActiveCfg = Debug|x64
+		{A20A54A4-9487-43D7-9A42-8B36D8D09A72}.Debug|x64.Build.0 = Debug|x64
+		{A20A54A4-9487-43D7-9A42-8B36D8D09A72}.Debug|x86.ActiveCfg = Debug|Win32
+		{A20A54A4-9487-43D7-9A42-8B36D8D09A72}.Debug|x86.Build.0 = Debug|Win32
+		{A20A54A4-9487-43D7-9A42-8B36D8D09A72}.Release|x64.ActiveCfg = Release|x64
+		{A20A54A4-9487-43D7-9A42-8B36D8D09A72}.Release|x64.Build.0 = Release|x64
+		{A20A54A4-9487-43D7-9A42-8B36D8D09A72}.Release|x86.ActiveCfg = Release|Win32
+		{A20A54A4-9487-43D7-9A42-8B36D8D09A72}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {063E81B7-0870-4085-9C66-6795CAA35159}
+	EndGlobalSection
+EndGlobal
